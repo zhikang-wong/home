@@ -129,6 +129,9 @@ mark { background: var(--mark); color: inherit; padding: 0 3px; border-radius: 3
 
 /* ---------------- Journey / Education entries ---------------- */
 .entry {
+  display: flex;
+  align-items: flex-start;
+  gap: 18px;
   background: var(--surface);
   border: 1px solid var(--border);
   border-radius: var(--radius);
@@ -136,6 +139,22 @@ mark { background: var(--mark); color: inherit; padding: 0 3px; border-radius: 3
   margin-bottom: 16px;
   box-shadow: var(--shadow);
 }
+/* Logo tile — white pad so transparent/brand logos read in light & dark mode.
+   Hides itself (via inline onerror) when the image file isn't present. */
+.logo {
+  flex: 0 0 auto;
+  width: 56px;
+  height: 56px;
+  border-radius: 12px;
+  background: #fff;
+  border: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+.logo img { width: 100%; height: 100%; object-fit: contain; padding: 8px; }
+.entry-body { flex: 1 1 auto; min-width: 0; }
 .entry-head {
   display: flex;
   justify-content: space-between;
