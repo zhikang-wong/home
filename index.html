@@ -3,136 +3,194 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Zhi Kang Wong — Product Leader</title>
-  <meta name="description" content="Zhi Kang Wong — Head of Product at Grab. Building customer-centric, impactful products across Southeast Asia." />
-
-  <!-- Open Graph / social preview -->
-  <meta property="og:title" content="Zhi Kang Wong — Product Leader" />
-  <meta property="og:description" content="Building customer-centric, impactful products across Southeast Asia." />
+  <title>Zhi Kang Wong — Hello</title>
+  <meta name="description" content="Zhi Kang Wong — product person, bass player, and serial tinkerer from Singapore." />
+  <meta property="og:title" content="Zhi Kang Wong" />
+  <meta property="og:description" content="Product person, bass player, and serial tinkerer from Singapore." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://hello-zhikang.com" />
-
   <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>👋</text></svg>" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
+  <script>document.documentElement.classList.add("js");</script>
 </head>
 <body>
+  <nav class="nav">
+    <div class="nav-inner">
+      <a class="nav-brand" href="#top">Zhi Kang</a>
+      <div class="nav-links">
+        <a href="#about">About</a>
+        <a href="#music">Music</a>
+        <a href="#fitness">Fitness</a>
+        <a href="#building">Building</a>
+        <a href="#work">Work</a>
+      </div>
+    </div>
+  </nav>
+
   <main class="container">
 
     <!-- ===================== HERO ===================== -->
     <header class="hero" id="top">
-      <!-- To use your photo: drop it in assets/img/profile.jpg. If missing, the initials avatar shows instead. -->
-      <div class="avatar">
-        <img src="assets/img/profile.jpg" alt="Zhi Kang Wong" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
-        <span class="avatar-fallback" aria-hidden="true">ZK</span>
+      <div class="hero-top">
+        <!-- Drop your photo in assets/img/profile.jpg — the "ZK" circle shows until you do. -->
+        <div class="avatar">
+          <img src="assets/img/profile.jpg" alt="Zhi Kang Wong" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+          <span class="avatar-fallback" aria-hidden="true">ZK</span>
+        </div>
+        <div>
+          <p class="eyebrow">👋🏻 Hello, I'm Zhi Kang</p>
+          <h1 class="name">Zhi Kang Wong</h1>
+          <p class="role">Product, music, running, and things I build at night · Singapore</p>
+        </div>
       </div>
-      <div class="hero-text">
-        <p class="eyebrow">👋🏻 Hello, I'm Zhi Kang</p>
-        <h1>Over the past 9 years, I've been building products and leading teams at
-          <a href="https://www.grab.com/sg/" target="_blank" rel="noopener">Grab</a> —
-          helping millions across Southeast Asia commute and get their deliveries fulfilled efficiently and reliably, every day.</h1>
-      </div>
+      <p class="statement">Product leader by day, <em>bass player</em> by night — and I'm increasingly convinced they're the <em>same job</em>.</p>
     </header>
 
-    <!-- ===================== MISSION ===================== -->
-    <section class="callout" aria-label="Mission">
-      <span class="callout-icon" aria-hidden="true">🚀</span>
-      <p>Building <mark>customer-centric</mark> and impactful products is my medium for
-        <mark>improving the lives of others</mark> — and I'd love to work with people and
-        organizations who share that vision.</p>
+    <!-- ===================== ABOUT ===================== -->
+    <section class="section reveal" id="about">
+      <p>Hi — I'm Zhi Kang, a product person from Singapore. I've spent the last nine years at <a href="https://www.grab.com/sg/" target="_blank" rel="noopener">Grab</a> building the systems that get millions of rides and deliveries across Southeast Asia to where they need to be. Outside work, you'll usually find me with a bass in my hands, chasing some new running goal, or up too late building something I didn't strictly need to build.</p>
+      <p>This little site is less a résumé and more a few of the things I care about — and why they're all, secretly, the same thing.</p>
     </section>
 
-    <!-- ===================== BEGINNINGS ===================== -->
-    <section class="section" id="beginnings">
-      <h2><span class="emoji" aria-hidden="true">🇸🇬</span> Beginnings</h2>
-      <p>Born and raised in <strong>Singapore</strong>, the little red dot in the middle of Southeast Asia.
-        Growing up, I loved mathematics and the physical sciences — so much so that I studied
-        <strong>Chemical &amp; Biomolecular Engineering</strong>, before a stint in the Silicon Valley
-        startup scene pivoted me into tech and, eventually, a Product Manager role at Grab.</p>
-      <p>In my spare time I enjoy <a href="https://adplist.org/mentors/zhi-kang-wong" target="_blank" rel="noopener">mentoring others</a>
-        as a way of <strong>giving back and sharing what I've learned</strong>. Do reach out if you're
-        interested in my work or think I can help with what you do.</p>
+    <!-- ===================== WHY I DO WHAT I DO ===================== -->
+    <section class="section reveal" id="why">
+      <h2><span class="emoji" aria-hidden="true">🧭</span> Why I do what I do</h2>
+
+      <div class="throughline">
+        <h3>I play bass — <span class="turn">so I think in timing.</span></h3>
+        <p>A bassist's whole job is to hold the groove so everyone else can take risks. That's also what a dispatch system does: keep thousands of moving parts in time so a ride just shows up. Same instinct, different stage.</p>
+      </div>
+
+      <div class="throughline">
+        <h3>I loved maths as a kid — <span class="turn">so I solve puzzles for a living.</span></h3>
+        <p>Who picks up whom, when, and at what price — marketplaces are giant optimisation puzzles. I never really stopped being the kid who liked the hard problem at the back of the book.</p>
+      </div>
+
+      <div class="throughline">
+        <h3>I can't stop tinkering — <span class="turn">so I build to think.</span></h3>
+        <p>If I can't put together a rough version of an idea, I probably don't understand it yet. These days that means vibecoding small apps and ML models on the side, just to see if they'll work.</p>
+      </div>
     </section>
 
-    <!-- ===================== JOURNEY ===================== -->
-    <!-- Each entry = logo tile (assets/img/*.png) + text. Logo hides itself if the file is missing. -->
-    <section class="section" id="journey">
-      <h2><span class="emoji" aria-hidden="true">💻</span> My Journey</h2>
+    <!-- ===================== BELIEFS ===================== -->
+    <section class="section reveal" id="beliefs">
+      <h2><span class="emoji" aria-hidden="true">💡</span> A few things I believe</h2>
+      <ul class="beliefs">
+        <li>Quick feedback from real users beats a beautiful plan, every time.</li>
+        <li>The best systems are the ones nobody notices — they just work.</li>
+        <li>Delight usually hides in the details users never consciously see.</li>
+      </ul>
+    </section>
 
-      <article class="entry">
-        <span class="logo"><img src="assets/img/grab.png" alt="Grab logo" onerror="this.parentNode.style.display='none'" /></span>
-        <div class="entry-body">
+    <!-- ===================== MUSIC ===================== -->
+    <section class="section reveal" id="music">
+      <h2><span class="emoji" aria-hidden="true">🎸</span> Music</h2>
+      <p>I play a 5-string bass through an HX Stomp, mostly covers and live sets around Singapore. Bass is the unglamorous job in a band — nobody walks out of a gig humming the bassline — but if it goes missing, everything suddenly feels wrong. I've made my peace with being the person whose job is to make everyone else sound good.</p>
+      <p>It turns out that's also the part that maps to my day job. A bassist locks the timing and the feel so the rest of the band can take risks and shine. A good marketplace does exactly the same thing for its users: it holds everything together so reliably that you never have to think about it. I'm drawn to that kind of invisible, load-bearing work — on stage and at work.</p>
+      <div class="takeaways">
+        <div class="takeaway"><strong>Timing is a team sport.</strong><span>You can't lock a groove alone — you lock it <em>with</em> people. Same with shipping anything that matters.</span></div>
+        <div class="takeaway"><strong>Listen more than you play.</strong><span>The best bass lines leave space. The best product decisions come from hearing what's already there before adding more.</span></div>
+        <div class="takeaway"><strong>Recover gracefully.</strong><span>Things go wrong live, every gig. You don't stop — you find the one again and keep the room moving.</span></div>
+      </div>
+      <p style="margin-top:18px">I even got tired of fumbling with chord charts mid-set and built an app to fix it — more on that in <a href="#building">Building</a>.</p>
+    </section>
+
+    <!-- ===================== FITNESS ===================== -->
+    <section class="section reveal" id="fitness">
+      <h2><span class="emoji" aria-hidden="true">🏃</span> Fitness</h2>
+      <!-- EDIT ME: swap in your real times / races / dates — placeholders below. -->
+      <p>I'm not a natural athlete — most of what I've learned about training, I learned the slow, humbling way. Not long ago I couldn't run 5k without stopping to walk. Since then I've finished my first half marathon and survived my first Hyrox — that brutal mash-up of running and functional stations that humbles you in a very public way. Neither came from talent. They came from showing up, over and over, mostly on the days I didn't feel like it.</p>
+      <div class="takeaways">
+        <div class="takeaway"><strong>Consistency beats intensity.</strong><span>The boring 80% — turning up on the unmotivated days — is what actually moves the needle. Same with shipping product.</span></div>
+        <div class="takeaway"><strong>Progress isn't linear, and that's fine.</strong><span>Some weeks you're slower. You don't quit on a bad week; you zoom out and keep going.</span></div>
+        <div class="takeaway"><strong>You can't shortcut the base.</strong><span>No clever plan replaces putting in the reps. The work that looks unglamorous is the work that counts.</span></div>
+      </div>
+      <p style="margin-top:18px">If you're near the start of your own running or Hyrox journey and want to compare notes, I'd genuinely love to chat.</p>
+    </section>
+
+    <!-- ===================== BUILDING ===================== -->
+    <section class="section reveal" id="building">
+      <h2><span class="emoji" aria-hidden="true">🛠️</span> Things I've Built</h2>
+      <p>I think with my hands — if an idea's any good, I want a rough version I can poke at. Lately that means <strong>vibecoding</strong>: sketching real, working apps with AI in the loop, fast. I also tinker with ML models and have a couple of patents from the systems side of my work. Short list for now — more coming as I keep tinkering.</p>
+      <div class="projects">
+        <a class="project" href="https://zhikang-wong.github.io/catalyst-music-companion/" target="_blank" rel="noopener">
+          <div class="project-head">
+            <h3>Catalyst Music Companion</h3>
+            <span class="tag">Web App · Vibecoded</span>
+          </div>
+          <p>I play in a gigging band and got tired of fumbling with chord charts mid-set — so I built this. Auto-scrolling charts that stay in time with the song, on-the-fly transpose with correct enharmonics, and a full multi-set gig run end to end. Works offline, no backend; one HTML file of vanilla JS.</p>
+          <span class="visit">Open the live app →</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- ===================== WORK ===================== -->
+    <section class="section reveal" id="work">
+      <h2><span class="emoji" aria-hidden="true">💼</span> Work — the chronology</h2>
+      <p>The short version of nine years: I started building carpooling products from scratch and ended up leading product for the engine behind Grab's marketplace.</p>
+      <div class="timeline">
+        <article class="entry">
+          <span class="logo"><img src="assets/img/grab.png" alt="Grab logo" onerror="this.parentNode.style.display='none'" /></span>
           <div class="entry-head">
             <h3>Grab</h3>
             <span class="entry-date">Aug 2017 – Present</span>
           </div>
-          <p class="entry-role">Head of Product</p>
-          <p>Part of the Fulfilment Tech Family, I lead teams building unique and efficient dispatching
-            capabilities (Batching, Pricing, Fulfilment Platform) for our Deliveries and Transport
-            services across the region.</p>
-        </div>
-      </article>
+          <p class="entry-role">Product Manager → Head of Product</p>
+          <p>Started by building our carpooling products (GrabShare, GrabHitch) from 0-1 and launching them across the region. Today I lead product for Fulfilment — the dispatching, pricing and platform systems behind every ride and delivery across 8 Southeast Asian markets.</p>
+        </article>
 
-      <article class="entry">
-        <span class="logo"><img src="assets/img/stellar.png" alt="Stellar Loyalty logo" onerror="this.parentNode.style.display='none'" /></span>
-        <div class="entry-body">
+        <article class="entry">
+          <span class="logo"><img src="assets/img/stellar.png" alt="Stellar Loyalty logo" onerror="this.parentNode.style.display='none'" /></span>
           <div class="entry-head">
             <h3>Stellar Loyalty</h3>
             <span class="entry-date">2015 – 2016</span>
           </div>
           <p class="entry-role">Associate Product Manager</p>
-          <p>Based in Foster City, CA, I helped build B2B products that improved customer engagement
-            and retention for other companies.</p>
-        </div>
-      </article>
+          <p>B2B SaaS in the Bay Area, via NUS Overseas Colleges. Where I first caught the product bug and decided this was the job for me.</p>
+        </article>
 
-      <article class="entry">
-        <span class="logo"><img src="assets/img/saf.png" alt="Singapore Armed Forces logo" onerror="this.parentNode.style.display='none'" /></span>
-        <div class="entry-body">
+        <article class="entry">
+          <span class="logo"><img src="assets/img/saf.png" alt="Singapore Armed Forces logo" onerror="this.parentNode.style.display='none'" /></span>
           <div class="entry-head">
             <h3>Singapore Armed Forces</h3>
             <span class="entry-date">2011 – 2013</span>
           </div>
           <p class="entry-role">Artillery Officer</p>
-          <p>Served as a Platoon Commander in charge of a team of 64 men and specialists. I led the team
-            across various overseas exercises and achieved the highest award for combat readiness.</p>
-        </div>
-      </article>
-    </section>
+          <p>Led a team of 64. I learned more about leadership under pressure here than just about anywhere since.</p>
+        </article>
+      </div>
 
-    <!-- ===================== EDUCATION ===================== -->
-    <section class="section" id="education">
-      <h2><span class="emoji" aria-hidden="true">📚</span> Education</h2>
-
-      <article class="entry">
-        <span class="logo"><img src="assets/img/quantic.png" alt="Quantic logo" onerror="this.parentNode.style.display='none'" /></span>
-        <div class="entry-body">
-          <h3>Quantic School of Business and Technology</h3>
-          <p class="entry-role">Master of Business Administration</p>
-        </div>
-      </article>
-
-      <article class="entry">
-        <span class="logo"><img src="assets/img/nus.png" alt="NUS logo" onerror="this.parentNode.style.display='none'" /></span>
-        <div class="entry-body">
-          <h3>National University of Singapore</h3>
-          <p class="entry-role">B.Eng. Chemical &amp; Biomolecular Engineering (Honours)</p>
-        </div>
-      </article>
-
-      <article class="entry">
-        <span class="logo"><img src="assets/img/stanford.png" alt="Stanford University logo" onerror="this.parentNode.style.display='none'" /></span>
-        <div class="entry-body">
-          <h3>Stanford University</h3>
-          <p class="entry-role">Management Science &amp; Engineering — NUS Overseas Colleges (NOC)</p>
-        </div>
-      </article>
+      <h2 style="margin-top:40px"><span class="emoji" aria-hidden="true">📚</span> Education</h2>
+      <div class="edu-grid">
+        <article class="edu">
+          <span class="logo"><img src="assets/img/quantic.png" alt="Quantic logo" onerror="this.parentNode.style.display='none'" /></span>
+          <div>
+            <h3>Quantic School of Business and Technology</h3>
+            <p>Master of Business Administration</p>
+          </div>
+        </article>
+        <article class="edu">
+          <span class="logo"><img src="assets/img/nus.png" alt="NUS logo" onerror="this.parentNode.style.display='none'" /></span>
+          <div>
+            <h3>National University of Singapore</h3>
+            <p>B.Eng. Chemical &amp; Biomolecular Engineering (Honours)</p>
+          </div>
+        </article>
+        <article class="edu">
+          <span class="logo"><img src="assets/img/stanford.png" alt="Stanford University logo" onerror="this.parentNode.style.display='none'" /></span>
+          <div>
+            <h3>Stanford University</h3>
+            <p>Management Science &amp; Engineering — NUS Overseas Colleges (NOC)</p>
+          </div>
+        </article>
+      </div>
     </section>
 
     <!-- ===================== GET IN TOUCH ===================== -->
-    <section class="section" id="contact">
+    <section class="section reveal" id="contact">
       <h2><span class="emoji" aria-hidden="true">☕</span> Get in Touch</h2>
       <div class="links">
         <a class="link-card" href="https://www.linkedin.com/in/zhikangwong" target="_blank" rel="noopener">
@@ -148,18 +206,22 @@
 
     <!-- ===================== FOOTER ===================== -->
     <footer class="footer">
-      <p class="regards"><em>Kind Regards,</em></p>
-      <!-- Optional: drop your signature image at assets/img/signature.png to show it here. -->
-      <img class="signature" src="assets/img/signature.png" alt="Zhi Kang's signature"
-           onerror="this.style.display='none';" />
-      <p class="copyright">© <span id="year"></span> Zhi Kang Wong</p>
+      <p class="regards">Kind Regards,</p>
+      <img class="signature" src="assets/img/signature.png" alt="Zhi Kang's signature" onerror="this.style.display='none';" />
+      <p class="copyright">© <span class="year"></span> Zhi Kang Wong</p>
     </footer>
 
   </main>
 
   <script>
-    // Keep the footer year current with zero maintenance.
-    document.getElementById("year").textContent = new Date().getFullYear();
+    document.querySelectorAll(".year").forEach((e) => e.textContent = new Date().getFullYear());
+    const reveals = document.querySelectorAll(".reveal");
+    if ("IntersectionObserver" in window) {
+      const io = new IntersectionObserver((entries) => {
+        entries.forEach((e) => { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } });
+      }, { threshold: 0.12, rootMargin: "0px 0px -8% 0px" });
+      reveals.forEach((el) => io.observe(el));
+    } else { reveals.forEach((el) => el.classList.add("in")); }
   </script>
 </body>
 </html>
