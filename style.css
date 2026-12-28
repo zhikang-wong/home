@@ -172,19 +172,20 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-
 .moment figcaption { margin-top: 12px; font-family: var(--serif); font-style: italic; font-size: 1.05rem; color: var(--muted); }
 
 /* ---------------- Lists (chronology, education, projects) ---------------- */
-.list { list-style: none; margin: 0; padding: 0; }
+/* Same serif and size as the rest of the page's running text */
+.list { list-style: none; margin: 0; padding: 0; font-family: var(--serif); font-size: 1.2rem; }
 .list li {
-  display: grid; grid-template-columns: 7.6rem minmax(0, 1fr); column-gap: 22px;
+  display: grid; grid-template-columns: 7.2rem minmax(0, 1fr); column-gap: 22px;
   padding: 18px 0; border-top: 1px solid var(--line);
 }
 .list li:first-child { border-top: 0; padding-top: 6px; }
 .list li:last-child { padding-bottom: 0; }
-.when { color: var(--faint); font-size: .92rem; font-variant-numeric: tabular-nums; padding-top: 2px; }
-.what { margin: 0; font-size: 1.02rem; line-height: 1.5; }
+.when { color: var(--muted); font-size: 1.08rem; line-height: 1.5; padding-top: 2px; white-space: nowrap; }
+.what { margin: 0; line-height: 1.45; }
 .what strong { font-weight: 600; }
 .what strong a { font-weight: 600; }
 .where { color: var(--muted); }
-.note { margin: 5px 0 0; color: var(--muted); font-size: 1rem; line-height: 1.6; }
+.note { margin: 5px 0 0; font-size: 1.04rem; line-height: 1.55; }
 
 /* Work: company logo under the years */
 .when { display: flex; flex-direction: column; align-items: center; justify-self: start; }
@@ -238,7 +239,7 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-
   .nav-links { gap: 4px 18px; }
   .nav-links a { font-size: .74rem; letter-spacing: .1em; }
   .letter, .closing p { font-size: 1.2rem; }
-  .aside p:not(.label) { font-size: 1.18rem; }
+  .aside p:not(.label), .list { font-size: 1.18rem; }
   .moment { padding-bottom: 48px; }
   .closing { padding-top: 48px; padding-bottom: 56px; }
 }
