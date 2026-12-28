@@ -33,5 +33,5 @@ The page works without any of them. See `assets/img/README.md` for the filenames
 ## Deploy (GitHub Pages)
 1. Push this repo to GitHub.
 2. Repo → **Settings → Pages** → Source: **Deploy from a branch** → `main` / `root`.
-3. Live at `https://zhikang-wong.github.io/personal-website/` within a minute.
+3. Live at `https://zhikang-wong.github.io/home/` within a minute.
 4. **Custom domain (optional):** add a `CNAME` file containing `hello-zhikang.com`, set it in Settings → Pages, then point your domain's DNS (a CNAME record to `zhikang-wong.github.io`).
