@@ -1,23 +1,11 @@
 # Images
 
-Drop these files here to match the original Notion site. Everything degrades gracefully — any image that's missing simply hides itself (the profile photo falls back to a "ZK" avatar; missing logos collapse their tile).
-
-### Personal
-| Filename | What | Notes |
+| Filename | What | If it's missing |
 |---|---|---|
-| `profile.jpg` | Your headshot | Square-ish crops best (original: `IMG_6388_cropped.jpg`). |
-| `signature.png` | Your signature | Transparent PNG works best (original: `signature.png`). |
-
-### Logos (Journey + Education)
-| Filename | For |
-|---|---|
-| `grab.png` | Grab |
-| `stellar.png` | Stellar Loyalty |
-| `saf.png` | Singapore Armed Forces |
-| `quantic.png` | Quantic School of Business and Technology |
-| `nus.png` | National University of Singapore |
-| `stanford.png` | Stanford University |
-
-Transparent PNGs (square) look best — they sit on a white tile that works in both light and dark mode.
-
-**Easiest way to grab them:** open your Notion page, right-click each image → **Save image as…** into this folder using the names above.
+| `profile.jpg` | Your portrait, shown beside the letter. 3:4 portrait crop (currently 930×1240). | A gradient tile with "ZK". |
+| `logos/quantic.png`, `logos/nus.svg`, `logos/stanford.svg` | School logos in the Education list. Quantic's is from quantic.edu; the NUS crest and Stanford wordmark are from Wikipedia / Wikimedia Commons. | A broken image; keep these three. All three have transparent backgrounds; in dark mode the page puts a light tile behind them. |
+| `logos/grab.svg`, `logos/stellar.png`, `logos/saf.svg` | Company logos under the years in "My journey", all with transparent backgrounds. Grab and SAF are vector files from Wikipedia; the Stellar Loyalty one is the old logo with its white background removed. | A broken image. |
+| `music/stage.jpg`, `music/bass.jpg`, `music/crowd.jpg` | Gig photos under "Catalyst, the band": one wide, two below. | A broken image; remove the `<img>` in `index.html` if you drop one. |
+| `fitness/hyrox.jpg`, `fitness/run.jpg` | Race photos under "Training for something", shown side by side. | Same as above. |
+| `cover.jpg` | Optional wide photo for the band at the top of the page (a skyline, a stage). | The teal-to-rose gradient. |
+| `moment.jpg` | Optional photo below the letter, with a caption you can edit in `index.html`. | The block removes itself. |
