@@ -7,7 +7,7 @@ A single-page personal site, written like a short letter: a photo, a few paragra
 index.html        # all the content + structure
 style.css         # all the styling (edit the :root variables to re-theme)
 assets/img/       # photos and logos go here (see that folder's README)
-CNAME             # custom domain (added when you map hello-zhikang.com)
+CNAME             # custom domain: hello-zhikang.com
 ```
 
 ## Page structure
@@ -33,5 +33,5 @@ The page works without any of them. See `assets/img/README.md` for the filenames
 ## Deploy (GitHub Pages)
 1. Push this repo to GitHub.
 2. Repo → **Settings → Pages** → Source: **Deploy from a branch** → `main` / `root`.
-3. Live at `https://zhikang-wong.github.io/home/` within a minute.
-4. **Custom domain (optional):** add a `CNAME` file containing `hello-zhikang.com`, set it in Settings → Pages, then point your domain's DNS (a CNAME record to `zhikang-wong.github.io`).
+3. Live at `https://hello-zhikang.com/` within a minute (`https://zhikang-wong.github.io/home/` forwards there).
+4. **Custom domain:** the `CNAME` file sets `hello-zhikang.com`. Its DNS is on Cloudflare: four A records for GitHub Pages (185.199.108.153 to 185.199.111.153) and `www` as a CNAME to `zhikang-wong.github.io`, all set to "DNS only".
