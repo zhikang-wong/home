@@ -28,7 +28,8 @@
       <div class="nav-links">
         <a href="#about">About</a>
         <a href="#off-the-clock">Off the Clock</a>
-        <a href="#journey">My Journey</a>
+        <a href="#projects">Projects</a>
+        <a href="#journey"><span class="nav-my">My </span>Journey</a>
         <a href="#contact">Contact</a>
       </div>
     </nav>
@@ -69,7 +70,7 @@
         <article class="aside">
           <p class="label">Music</p>
           <h3>Catalyst, the Band</h3>
-          <p>I play bass in Catalyst, a covers band here in Singapore. Our typical set runs from Mandopop ballads to rock, pop and funk, so nobody gets comfortable for long. I am a "behind the scenes" kind of guy and the job is the same whatever the song: hold the groove and make everyone else sound good. I'm so blessed to be doing this more "properly" for about 7 years+ now and we even ran 4 private gigs with up to 400 people in attendance! Check us out at our <a href="https://www.instagram.com/catalyst.band.sg/?hl=en" target="_blank" rel="noopener">Instagram page</a>. I also got tired enough of fumbling with chord charts mid-set that I <a href="https://zhikang-wong.github.io/catalyst-music-companion/" target="_blank" rel="noopener">built us an app</a> to run the whole gig.</p>
+          <p>I play bass in Catalyst, a covers band here in Singapore. Our typical set runs from Mandopop ballads to rock, pop and funk, so nobody gets comfortable for long. I am a "behind the scenes" kind of guy and the job is the same whatever the song: hold the groove and make everyone else sound good. I'm so blessed to be doing this more "properly" for about 7 years+ now and we even ran 4 private gigs with up to 400 people in attendance! Check us out at our <a href="https://www.instagram.com/catalyst.band.sg/?hl=en" target="_blank" rel="noopener">Instagram page</a>!</p>
           <div class="shots">
             <img class="wide" src="assets/img/music/stage.jpg" alt="Catalyst on stage mid-song, with the crowd's hands in the air" width="1500" height="1000" loading="lazy" />
             <img src="assets/img/music/bass.jpg" alt="Zhi Kang playing a five-string bass under purple stage lights" width="1000" height="750" loading="lazy" />
@@ -87,6 +88,81 @@
           </div>
         </article>
       </div>
+    </section>
+
+    <!-- ===================== SIDE PROJECTS =====================
+         Each project is a short write-up plus a "canvas" of screenshots.
+         To add one, copy a whole <article class="project"> block. -->
+    <section class="projects wrap" id="projects">
+      <div class="project-row">
+        <h2>Side Projects</h2>
+        <p>I enjoy building and working off ideas that make my life better. Here are two of them, and there's more on <a href="https://github.com/zhikang-wong" target="_blank" rel="noopener">my&nbsp;GitHub</a>.</p>
+      </div>
+
+      <article class="project">
+        <div class="project-row">
+          <div>
+            <p class="label">For the band</p>
+            <h3>Music Companion</h3>
+          </div>
+          <div>
+            <ul class="highlights">
+              <li><strong>Auto-Scrolling Charts:</strong> The chords move along with the tempo of the song so it helps me while playing live</li>
+              <li><strong>Section Jumps:</strong> One tap takes me straight to the verse, chorus or bridge in case I miss a beat</li>
+              <li><strong>Transpose on the Fly:</strong> For when a song needs to go up or down a few steps to suit the singer</li>
+              <li><strong>Metronome and Cues:</strong> A visual beat, plus a click that counts us in and calls out the next section so we all land together</li>
+              <li><strong>Works Offline:</strong> The whole setup is able to run without Wi-Fi, which is one less thing to worry about on stage</li>
+            </ul>
+          </div>
+        </div>
+        <ul class="canvas" tabindex="0" aria-label="Screenshots of Music Companion">
+          <li class="frame is-selected" style="--w:1180; --h:820">
+            <span class="frame-name">Setlist and chart</span>
+            <a href="assets/img/projects/catalyst-demo-setlist.png" target="_blank" rel="noopener"><img src="assets/img/projects/catalyst-demo-setlist.png" alt="Music Companion on a tablet, with the setlist on the left and a chord chart on the right" width="2360" height="1640" loading="lazy" /></a>
+            <span class="frame-size" aria-hidden="true">1180 × 820</span>
+          </li>
+          <li class="frame" style="--w:820; --h:1100">
+            <span class="frame-name">Mid-song</span>
+            <a href="assets/img/projects/catalyst-demo-playing.png" target="_blank" rel="noopener"><img src="assets/img/projects/catalyst-demo-playing.png" alt="The chart playing mid-song, with the current line highlighted in yellow and a beat counter at the top" width="1640" height="2200" loading="lazy" /></a>
+          </li>
+        </ul>
+        <p class="canvas-note">Shown with a made-up song. Tap any screen to see it full size.</p>
+      </article>
+
+      <article class="project">
+        <div class="project-row">
+          <div>
+            <p class="label">For training</p>
+            <h3>Fitness Hub</h3>
+          </div>
+          <div>
+            <ul class="highlights">
+              <li><strong>Everything in One Place:</strong> Training, food and recovery in one single view</li>
+              <li><strong>Snap a Meal:</strong> I take a photo and AI helps me work out the calories and macros to support my fitness goals</li>
+              <li><strong>Garmin Sync:</strong> I use Garmin's API to automatically sync my sleep and health performance alongside any workouts</li>
+              <li><strong>Progress Charts:</strong> Displays my distance, pace and consistency over time in an intuitive manner</li>
+            </ul>
+          </div>
+        </div>
+        <ul class="canvas canvas--phones" tabindex="0" aria-label="Screenshots of Fitness Hub">
+          <li class="frame" style="--w:390; --h:844">
+            <span class="frame-name">Today</span>
+            <a href="assets/img/projects/fitness-home.png" target="_blank" rel="noopener"><img src="assets/img/projects/fitness-home.png" alt="Fitness Hub home screen showing calories left to eat, macros and training for the week" width="780" height="1688" loading="lazy" /></a>
+          </li>
+          <li class="frame is-selected" style="--w:390; --h:844">
+            <span class="frame-name">Meal check</span>
+            <a href="assets/img/projects/fitness-meal.png" target="_blank" rel="noopener"><img src="assets/img/projects/fitness-meal.png" alt="An AI estimate of a chicken rice lunch, broken down by item, with buttons to reject it or approve and log it" width="780" height="1688" loading="lazy" /></a>
+            <span class="frame-size" aria-hidden="true">390 × 844</span>
+            <span class="cursor" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M1 1l5.2 13.2 2-5.6 5.6-2z"/></svg><b>Zhi Kang</b></span>
+          </li>
+          <li class="frame" style="--w:390; --h:844">
+            <span class="frame-name">Training log</span>
+            <a href="assets/img/projects/fitness-training.png" target="_blank" rel="noopener"><img src="assets/img/projects/fitness-training.png" alt="Training log showing time trained this week and a list of recent workouts" width="780" height="1688" loading="lazy" /></a>
+          </li>
+        </ul>
+        <p class="canvas-note">Shown with sample data, not my real numbers.</p>
+      </article>
+
     </section>
 
     <!-- ===================== MY JOURNEY ===================== -->

@@ -11,7 +11,7 @@ CNAME             # custom domain (added when you map hello-zhikang.com)
 ```
 
 ## Page structure
-Cover band with the nav → About (portrait + letter) → optional photo → Off the clock (band + fitness) → My journey (work, then education with school logos) → "Get in touch" with centred LinkedIn, GitHub and email icons.
+Cover band with the nav → About (portrait + letter) → optional photo → Off the clock (band + fitness) → Side projects (write-up plus a design-canvas of screenshots for each) → My journey (work, then education with school logos) → "Get in touch" with centred LinkedIn, GitHub and email icons.
 
 ## Design
 - **Type:** Newsreader (serif, for the letter and headings) + Inter (for lists and labels), loaded from Google Fonts.
